@@ -216,42 +216,7 @@ Voice Artists Collection
 
 <br>
 
-<h3 align="center">Credits</h3>
-
-<p align="center">
-Thanks to the original uploaders and everyone who helped preserve this content :shipit:
-</p>
-
-<br>
-
-<table align="center">
-<tr>
-<th>Barbara's Final Message</th>
-</tr>
-<tr>
-<td>
-
-…ま、正直ちょっとは寂しいけど…な、泣いてなんかないんだからね！
-
-アンタたちはまたどこかで私に会えるように祈っておきなさいよ！
-
-じゃね！
-
-
-<p align="right"><i>バーバラ  2020</i></p>
-
-</td>
-</tr>
-</table>
-<p align="center">
-  <a href="Images/CKexBG3VEAEqDOC.png">
-    <img src="Images/CKexBG3VEAEqDOC.png" width="500">
-  </a>
-</p>
-
-<br>
-
-<h3 align="center">Useful Resources</h3>
+<h3 align="center">Resources</h3>
 
 <p align="center">
 
@@ -289,3 +254,42 @@ gnc140</a>'s <strong>40 Movie Songs</strong> and <ins>10</ins> Vocaloid Singers 
 (<a href="https://mega.nz/file/oB9HALYR#FZvAC4HIa8XiW4iCnbVKAucMB-ugFI3MxjOoecC_g2M">MV40_VOC10_filer</a>)
 
 </p>
+
+<br>
+<h3 align="center">Credits</h3>
+
+<p align="center">
+Thanks to the original uploaders and everyone who helped preserve this content :shipit:
+</p>
+
+<br>
+
+<a href="Images/secret_chara.png">
+  <img src="Images/secret_chara.png" align="left" width="350">
+</a>
+
+<br>
+
+<br>
+
+<p>
+…ま、正直ちょっとは寂しいけど…な、泣いてなんかないんだからね！
+</p>
+
+<p>
+アンタたちはまたどこかで私に会えるように祈っておきなさいよ！
+</p>
+
+<p>
+じゃね！
+</p>
+
+<p align="center"><i>バーバラ 2020</i></p>
+
+<br clear="both">
+
+<p align="center">
+<sub>Barbara's Final Message</sub>
+</p>
+
+<br>
