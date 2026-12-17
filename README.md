@@ -265,7 +265,7 @@ Thanks to the original uploaders and everyone who helped preserve this content :
 <br>
 
 <a href="Images/secret_chara.png">
-  <img src="Images/secret_chara.png" align="left" width="350" hspace="30">
+  <img src="Images/secret_chara.png" align="left" width="350" hspace="70">
 </a>
 
 <br>
