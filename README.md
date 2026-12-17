@@ -284,12 +284,9 @@ Thanks to the original uploaders and everyone who helped preserve this content :
 …ま、正直ちょっとは寂しいけど…<br>
 な、泣いてなんかないんだからね！
 </p>
-
 <p>
-アンタたちはまたどこかで<br>
-私に会えるように祈っておきなさいよ！
+アンタたちはまたどこかで私に会えるように<br>祈っておきなさいよ！
 </p>
-
 <p>
 じゃね！
 </p>
