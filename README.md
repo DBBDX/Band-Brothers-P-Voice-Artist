@@ -196,44 +196,15 @@ Voice Artists Collection
 
 <br>
 
-<h3 align="center">Useful Resources</h3>
+<h3 align="center">How to Install</h3> 
+  
+<p align="center">- Download <a href="https://github.com/AdibSurani/Degausser">Degausser</a> for your PC</p>
+  
+<p align="center">- Download the Singers from <a href="https://github.com/DBBDX/Band-Brothers-P-Voice-Artist/releases">Releases</a></p>
 
-<p align="center">
-
-<a href="https://github.com/AdibSurani/Degausser">
-Degausser
-</a>
-
-</p>
-
-<p align="center"> 大合奏!バンドブラザーズP <a href="https://wikiwiki.jp/bandbrosp/%E3%83%A2%E3%83%BC%E3%83%89/%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0">
-Wiki</a>
-
-</p>
-
-<p align="center">
-
-<a href="https://github.com/Neobeo/JamWithTheBandP-English">
-Jam With The Band P English Translation
-</a>
-
-</p>
-
-<p align="center">
-
-<a href="https://gbatemp.net/members/naderino.301146/">
-Naderino</a>'s <strong>9,000+ Song</strong> Collection
-(<a href="https://drive.google.com/file/d/1zsuhBsvQQT860p5aMst-AKhprqPpJkCt/view?usp=sharing">Artisted - BBP Renamed and Romanized</a>)
-
-</p>
-
-<p align="center">
-
-<a href="https://gbatemp.net/members/gnc140.392345/">
-gnc140</a>'s <strong>40 Movie Songs</strong> and <ins>10</ins> Vocaloid Singers Collection
-(<a href="https://mega.nz/file/oB9HALYR#FZvAC4HIa8XiW4iCnbVKAucMB-ugFI3MxjOoecC_g2M">MV40_VOC10_filer</a>)
-
-</p>
+<p align="center">- Follow the instructions provided with Degausser to import the .bbpv files</p>
+  
+<p align="center">- Enjoy!</p>
 
 <br>
 
@@ -276,4 +247,45 @@ Thanks to the original uploaders and everyone who helped preserve this content :
   <a href="Images/CKexBG3VEAEqDOC.png">
     <img src="Images/CKexBG3VEAEqDOC.png" width="500">
   </a>
+</p>
+
+<br>
+
+<h3 align="center">Useful Resources</h3>
+
+<p align="center">
+
+<a href="https://github.com/AdibSurani/Degausser">
+Degausser
+</a>
+
+</p>
+
+<p align="center"> 大合奏!バンドブラザーズP <a href="https://wikiwiki.jp/bandbrosp/%E3%83%A2%E3%83%BC%E3%83%89/%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0">
+Wiki</a>
+
+</p>
+
+<p align="center">
+
+<a href="https://github.com/Neobeo/JamWithTheBandP-English">
+Jam With The Band P English Translation
+</a>
+
+</p>
+
+<p align="center">
+
+<a href="https://gbatemp.net/members/naderino.301146/">
+Naderino</a>'s <strong>9,000+ Song</strong> Collection
+(<a href="https://drive.google.com/file/d/1zsuhBsvQQT860p5aMst-AKhprqPpJkCt/view?usp=sharing">Artisted - BBP Renamed and Romanized</a>)
+
+</p>
+
+<p align="center">
+
+<a href="https://gbatemp.net/members/gnc140.392345/">
+gnc140</a>'s <strong>40 Movie Songs</strong> and <ins>10</ins> Vocaloid Singers Collection
+(<a href="https://mega.nz/file/oB9HALYR#FZvAC4HIa8XiW4iCnbVKAucMB-ugFI3MxjOoecC_g2M">MV40_VOC10_filer</a>)
+
 </p>
