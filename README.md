@@ -6,9 +6,10 @@ Voice Artists Collection
 
 <br>
 
+
 <p align="center">
-  <a href="Images/ELFyYD7U0AAYBmA.jpg">
-    <img src="Images/ELFyYD7U0AAYBmA.jpg" width="350">
+  <a href="Images/barbara.png">
+    <img src="Images/barbara.png" width="350">
   </a>
 </p>
 
@@ -196,14 +197,11 @@ Voice Artists Collection
 
 <br>
 
-
 <p align="center">
-  <a href="Images/barbara.png">
-    <img src="Images/barbara.png" width="350">
+  <a href="Images/ELFyYD7U0AAYBmA.jpg">
+    <img src="Images/ELFyYD7U0AAYBmA.jpg" width="350">
   </a>
 </p>
-
-<br>
  
 <h3 align="center">How to Install</h3>
  
@@ -219,8 +217,6 @@ Voice Artists Collection
 <p align="center">
 Enjoy!
 </p>
-
-<br>
 
 <p align="center">
   <a href="Images/EJUXu5EVUAE5hjr.jpg">
