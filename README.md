@@ -217,10 +217,10 @@ Voice Artists Collection
 <p align="center">
 Enjoy!
 </p>
-
+<br>
 <p align="center">
   <a href="Images/EJUXu5EVUAE5hjr.jpg">
-    <img src="Images/EJUXu5EVUAE5hjr.jpg" width="900">
+    <img src="Images/EJUXu5EVUAE5hjr.jpg">
   </a>
 </p>
 
