@@ -1,7 +1,7 @@
 <h1 align="center">
-Complete Collection of Voice Artists 
-  <br>
- from the 3DS game 大合奏!バンドブラザーズP
+Voice Artists Collection
+<br>
+<sub>大合奏!バンドブラザーズP</sub>
 </h1>
 
 <br>
