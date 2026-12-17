@@ -8,7 +8,7 @@ Voice Artists Collection
 
 <p align="center">
   <a href="Images/ELFyYD7U0AAYBmA.jpg">
-    <img src="Images/ELFyYD7U0AAYBmA.jpg" width="500">
+    <img src="Images/ELFyYD7U0AAYBmA.jpg" width="350">
   </a>
 </p>
 
@@ -196,15 +196,29 @@ Voice Artists Collection
 
 <br>
 
-<h3 align="center">How to Install</h3> 
-  
-<p align="center">- Download <a href="https://github.com/AdibSurani/Degausser">Degausser</a> for your PC</p>
-  
-<p align="center">- Download the Singers from <a href="https://github.com/DBBDX/Band-Brothers-P-Voice-Artist/releases">Releases</a></p>
 
-<p align="center">- Follow the instructions provided with Degausser to import the .bbpv files</p>
-  
-<p align="center">- Enjoy!</p>
+<p align="center">
+  <a href="Images/barbara.png">
+    <img src="Images/barbara.png" width="350">
+  </a>
+</p>
+
+<br>
+ 
+<h3 align="center">How to Install</h3>
+ 
+<p align="center">
+• Download <a href="https://github.com/AdibSurani/Degausser">Degausser</a> for your PC<br>
+</p>
+<p align="center">
+• Download the Singers from <a href="https://github.com/DBBDX/Band-Brothers-P-Voice-Artist/releases">Releases</a><br>
+</p>
+<p align="center">
+• Import the .bbpv files<br>
+</p>
+<p align="center">
+Enjoy!
+</p>
 
 <br>
 
@@ -213,8 +227,6 @@ Voice Artists Collection
     <img src="Images/EJUXu5EVUAE5hjr.jpg" width="900">
   </a>
 </p>
-
-<br>
 
 <h3 align="center">Resources</h3>
 
@@ -256,6 +268,7 @@ gnc140</a>'s <strong>40 Movie Songs</strong> and <ins>10</ins> Vocaloid Singers 
 </p>
 
 <br>
+
 <h3 align="center">Credits</h3>
 
 <p align="center">
