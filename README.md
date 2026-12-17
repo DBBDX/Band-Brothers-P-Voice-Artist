@@ -273,11 +273,13 @@ Thanks to the original uploaders and everyone who helped preserve this content :
 <br>
 
 <p>
-…ま、正直ちょっとは寂しいけど…な、泣いてなんかないんだからね！
+…ま、正直ちょっとは寂しいけど…<br>
+な、泣いてなんかないんだからね！
 </p>
 
 <p>
-アンタたちはまたどこかで私に会えるように祈っておきなさいよ！
+アンタたちはまたどこかで<br>
+私に会えるように祈っておきなさいよ！
 </p>
 
 <p>
@@ -291,5 +293,3 @@ Thanks to the original uploaders and everyone who helped preserve this content :
 <p align="center">
 <sub>Barbara's Final Message</sub>
 </p>
-
-<br>
